@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TFSE Quiz Results · 测验成绩</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Beijing University of Technology · 北京工业大学</p>
+      <h1>TFSE Quiz Results <span class="zh">测验成绩</span></h1>
+      <p class="course" id="course"></p>
+      <p class="updated" id="updated"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card" id="lookup">
+      <h2>My results <span class="zh">我的成绩</span></h2>
+      <p class="hint">Enter the private code your instructor sent you (e.g. <code>TF-ABCD-2345</code>). Do not share it.
+        <span class="zh">请输入老师发给你的个人代码，请勿与他人分享。</span></p>
+      <form id="code-form" autocomplete="off">
+        <input id="code-input" name="code" type="password" placeholder="TF-XXXX-XXXX" spellcheck="false" aria-label="Private code">
+        <button type="submit">Show <span class="zh">查看</span></button>
+        <button type="button" id="code-clear" class="ghost" hidden>Hide <span class="zh">隐藏</span></button>
+      </form>
+      <p class="message" id="code-message" role="status"></p>
+      <div id="my-results"></div>
+    </section>
+
+    <section class="card">
+      <h2>Class overview <span class="zh">全班概况</span></h2>
+      <p class="hint">Percentages are scores divided by the number of items. Select a quiz to see how the class did on each question.
+        <span class="zh">点击测验查看每道题的正确率。</span></p>
+      <div id="overview"></div>
+    </section>
+
+    <section class="card" id="quiz-detail" hidden>
+      <h2 id="detail-title"></h2>
+      <p class="hint" id="detail-summary"></p>
+      <div id="detail-items"></div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p>Results are pseudonymous: no names or student numbers are published. Correct answers are discussed in class, not shown here.
+      <span class="zh">本页不公开姓名或学号；正确答案在课堂上讲解。</span></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

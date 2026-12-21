@@ -1,0 +1,7749 @@
+{
+ "course": "Theoretical Foundations of Software Engineering · Fall 2026",
+ "generated": "2026-12-21 08:07 UTC",
+ "quizzes": [
+  {
+   "id": "2.A",
+   "week": 2,
+   "title": "Generic framework and prescriptive models",
+   "n_items": 7,
+   "stems": [
+    "Pressman’s generic process framework activities are",
+    "Umbrella activities",
+    "The waterfall model’s distinctive claim is",
+    "The spiral model differs from one-pass waterfall mainly because it",
+    "Incremental development aims to",
+    "Plan-driven processes are most justified when",
+    "“Product and process” (P 2.8) reminds us that"
+   ],
+   "attempts": 16,
+   "percent": {
+    "mean": 0.9732,
+    "median": 1.0,
+    "sd": 0.1071,
+    "min": 0.5714,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    0.9375,
+    1.0,
+    0.9375,
+    1.0,
+    1.0,
+    1.0,
+    0.9375
+   ]
+  },
+  {
+   "id": "2.B",
+   "week": 2,
+   "title": "Agile (P Ch 3 · S Ch 2)",
+   "n_items": 8,
+   "stems": [
+    "Agility and cost of change (Pressman): agile processes aim to",
+    "“Working software over comprehensive documentation” means",
+    "Extreme Programming characteristically includes",
+    "In Scrum (Sommerville), the Product Backlog is",
+    "A Sprint Goal should be",
+    "Empirical process control means",
+    "Plan-driven and agile are best treated as",
+    "Sommerville Ch 2 places agile mainly in the context of"
+   ],
+   "attempts": 18,
+   "percent": {
+    "mean": 1.0,
+    "median": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "2.C",
+   "week": 2,
+   "title": "LMS process application",
+   "n_items": 5,
+   "stems": [
+    "Framework activity “communication” for the LMS includes",
+    "A Sprint Review is primarily for",
+    "Pure waterfall with volatile fine rules risks",
+    "Student-team SCM as an umbrella activity should at least include",
+    "Mapping Scrum artefacts into Pressman’s framework is useful because"
+   ],
+   "attempts": 19,
+   "percent": {
+    "mean": 1.0,
+    "median": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "3.A",
+   "week": 3,
+   "title": "Principles and RE (P)",
+   "n_items": 8,
+   "stems": [
+    "Core principles that guide practice (P Ch 4) exist to",
+    "Requirements engineering (P) typically includes",
+    "A stakeholder is",
+    "A functional requirement specifies",
+    "A good non-functional requirement should",
+    "Which requirement is least testable?",
+    "Use cases (P) emphasise",
+    "Requirements validation asks mainly"
+   ],
+   "attempts": 21,
+   "percent": {
+    "mean": 0.9762,
+    "median": 1.0,
+    "sd": 0.0503,
+    "min": 0.875,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    0.9524,
+    1.0,
+    0.8571,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "3.B",
+   "week": 3,
+   "title": "Personas, scenarios, stories (S Ch 3)",
+   "n_items": 8,
+   "stems": [
+    "A persona is",
+    "A scenario (S) typically",
+    "A user story template “As a … I want … so that …” is primarily",
+    "Stories differ from Pressman use cases in that stories are usually",
+    "Acceptance criteria on a story",
+    "For the LMS, a librarian persona and a student persona help because",
+    "MoSCoW “Won’t have (this time)” means",
+    "Tracing stories to FR IDs in the SRS is valuable because"
+   ],
+   "attempts": 21,
+   "percent": {
+    "mean": 0.9881,
+    "median": 1.0,
+    "sd": 0.0376,
+    "min": 0.875,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    0.9524,
+    0.9524,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "3.C",
+   "week": 3,
+   "title": "LMS application",
+   "n_items": 6,
+   "stems": [
+    "“A librarian can add a title with ISBN, author, and copy count” is",
+    "“Catalogsearchp95lessthanorequalto2sonthereferencedataset”is",
+    "Fine policy belongs in requirements because",
+    "Copying another team’s SRS/stories verbatim is",
+    "A good out-of-scope line for this semester is",
+    "Combining P use cases and S stories in A3 is intended to"
+   ],
+   "attempts": 21,
+   "percent": {
+    "mean": 0.9286,
+    "median": 1.0,
+    "sd": 0.1351,
+    "min": 0.5,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    0.9048,
+    0.9524,
+    0.9524,
+    0.7619,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "4.A",
+   "week": 4,
+   "title": "Analysis and scenario/class models (P)",
+   "n_items": 8,
+   "stems": [
+    "Requirements analysis (P) aims to",
+    "Scenario-based modeling centres on",
+    "Class-based modeling at analysis level should emphasise",
+    "CRC cards help teams",
+    "A behavioral model (P Ch 7) is especially useful for",
+    "Flow-oriented modeling (DFD-style) emphasises",
+    "An analysis model is “wrong” if",
+    "Validation note in A4 asks you to"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.9875,
+    "median": 1.0,
+    "sd": 0.0559,
+    "min": 0.75,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    0.95,
+    0.95,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "4.C",
+   "week": 4,
+   "title": "Integrating models and backlog",
+   "n_items": 6,
+   "stems": [
+    "Operations on analysis classes should",
+    "If the state model cannot represent “overdue,” then",
+    "God-class analysis models are discouraged because",
+    "Feature packing for a sprint should consider",
+    "Formal Z/SPIN work in this course belongs primarily in",
+    "A4’s dual deliverable (P models + S features) is meant to"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 1.0,
+    "median": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "5.A",
+   "week": 5,
+   "title": "Design concepts (P Ch 8)",
+   "n_items": 8,
+   "stems": [
+    "Information hiding (Parnas, as in P) says a module should",
+    "Functional independence is improved when",
+    "Cohesion refers to",
+    "Coupling refers to",
+    "A god class LibrarySystem.run_everything typically shows",
+    "Abstraction in design means",
+    "Refactoring (P) is",
+    "Component-level design focuses on"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.9625,
+    "median": 1.0,
+    "sd": 0.0821,
+    "min": 0.75,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    0.9,
+    1.0,
+    1.0,
+    0.85,
+    1.0,
+    0.95,
+    1.0
+   ]
+  },
+  {
+   "id": "5.C",
+   "week": 5,
+   "title": "Critique practice",
+   "n_items": 5,
+   "stems": [
+    "Fine policy as a replaceable module demonstrates",
+    "Putting SMTP calls inside every borrow path mainly hurts",
+    "Input validation rules in A5 should be",
+    "Dependency on abstractions (e.g. Notifier) rather than a vendor SDK is",
+    "Week 5 connects to Week 8 testing because"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.95,
+    "median": 1.0,
+    "sd": 0.0889,
+    "min": 0.8,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    0.75,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "6.A",
+   "week": 6,
+   "title": "Architecture and architectural styles (P Ch 9, S Ch 4)",
+   "n_items": 10,
+   "stems": [
+    "In this week’s lecture, software architecture is defined as",
+    "Choosing the data structure for the hold queue inside HoldService is best classified as",
+    "In a *closed* layered architecture, a request from the presentation layer",
+    "The lecture warns that a layered system turns into a “logical mess” when developers",
+    "A commonly cited shortcoming of client–server architecture is that",
+    "In MVC as presented, the Model",
+    "Showing the array [14, 26, 31] as both a bar chart and a pie chart illustrates that, in MVC,",
+    "A nightly import job validates, normalises, de-duplicates, and then indexes catalogue records, one stage after another. Which style fits best?",
+    "Why is peer-to-peer a poor fit for storing the LMS fines ledger?",
+    "In Sommerville’s layered model of a document retrieval system, logging and user-account management sit in the *basic services* layer near the bottom because"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.94,
+    "median": 1.0,
+    "sd": 0.0754,
+    "min": 0.8,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    0.8,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9,
+    0.75,
+    1.0,
+    0.95
+   ]
+  },
+  {
+   "id": "6.B",
+   "week": 6,
+   "title": "Quality attributes, microservices, and C4 views",
+   "n_items": 10,
+   "stems": [
+    "In the style comparison cards, layered architecture scores *low* on ease of deployment because",
+    "Event-driven architecture scores high on scalability and performance but *low* on testability because",
+    "The microservices card rates performance as *low* mainly because",
+    "In the pipe-and-filter card, performance decreases",
+    "Microservices, as presented in the lecture, are characterised by",
+    "In the C4 model, a *container* is",
+    "A C4 Level 1 System Context diagram should",
+    "Which C4 level answers “How is this container structured?” for architects and developers?",
+    "In the microkernel (plug-in) card, testability is rated *high* because",
+    "Which set of weaknesses does the lecture list for microservices?"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.92,
+    "median": 1.0,
+    "sd": 0.1609,
+    "min": 0.3,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    0.95,
+    1.0,
+    0.85,
+    0.8,
+    0.95,
+    0.95,
+    0.95,
+    0.8,
+    1.0,
+    0.95
+   ]
+  },
+  {
+   "id": "6.C",
+   "week": 6,
+   "title": "Libra LMS case, ADRs, and evidence",
+   "n_items": 10,
+   "stems": [
+    "An Architecture Decision Record (ADR) captures",
+    "ADR #1 chose a modular monolith over microservices for the Libra LMS. Which context justified that choice?",
+    "Which *negative* consequence is recorded in ADR #1?",
+    "In the lecture, a *modular monolith* means",
+    "ADR #2 chose server-side rendering (SSR) over a single-page application (SPA). Which cost did the team explicitly accept?",
+    "Trade-off debate: Team A raises a “book returned” event that a notification module consumes; Team B has LoanService call EmailService synchronously. Which statement is most accurate?",
+    "In the A6 studio, which pattern is recommended for FinePolicy, where fine rules differ by patron type and must be swappable without editing circulation code?",
+    "Which statement is supported by this week’s reading list?",
+    "Which statement matches the Libra LMS data model?",
+    "The ADR takeaway “context is king” means that"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.93,
+    "median": 1.0,
+    "sd": 0.1559,
+    "min": 0.3,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.9,
+    0.8,
+    0.95,
+    0.95,
+    0.95
+   ]
+  },
+  {
+   "id": "7.A",
+   "week": 7,
+   "title": "Quality and reviews (P)",
+   "n_items": 8,
+   "stems": [
+    "Software quality (P) is best treated as",
+    "The cost-of-quality idea implies that",
+    "Defect amplification means",
+    "A formal technical review (FTR) is",
+    "SQA (P Ch 16) is primarily about",
+    "Defect Removal Efficiency is best computed as",
+    "For an LMS FinePolicy bug, relative fix cost 1 at SRS FTR and 80 live, with base 1 h at 60 CNY/h, the **savings** of catching it in SRS vs live is",
+    "Reliability R(t)=e^{-λ t} with λ=0.002 /h; the time t^* where R(t^*)=0.90 is closest to"
+   ],
+   "attempts": 21,
+   "percent": {
+    "mean": 0.9881,
+    "median": 1.0,
+    "sd": 0.0376,
+    "min": 0.875,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9048
+   ]
+  },
+  {
+   "id": "7.B",
+   "week": 7,
+   "title": "Security and privacy (S Ch 7)",
+   "n_items": 8,
+   "stems": [
+    "Authentication is about",
+    "Authorization is about",
+    "A common web attack class discussed in product security is",
+    "Privacy (S) for an LMS especially concerns",
+    "Least privilege for librarian vs patron roles means",
+    "Risk score for prioritising LMS threats is best taken as",
+    "Approximate entropy H = L\\log_2|A| for a 4-digit PIN (|A|=10, L=4) is closest to",
+    "Code reviews (S 9.5) complement FTR by"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.9625,
+    "median": 1.0,
+    "sd": 0.0714,
+    "min": 0.75,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    0.95,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.85,
+    0.9,
+    1.0
+   ]
+  },
+  {
+   "id": "7.C",
+   "week": 7,
+   "title": "",
+   "n_items": 8,
+   "stems": [
+    "An FTR checklist for the LMS SRS should include questions like",
+    "On the LMS authorization matrix, a **Patron** should typically be **DENIED**",
+    "Measuring “fast borrow” as **p95 latency 2000 ms** is better than “the system is fast” because",
+    "For FinePolicy fine=\\min(0.50· d,\\ 20), days late d=50 must assert",
+    "A threat “stolen librarian session cookie” with L=4, I=5 has S equal to",
+    "Which tool usage best matches **static** finding of risky Python patterns in the LMS app?",
+    "Privacy control example for borrowing history",
+    "A7 without a privacy control for student data is"
+   ],
+   "attempts": 21,
+   "percent": {
+    "mean": 0.9464,
+    "median": 1.0,
+    "sd": 0.1013,
+    "min": 0.625,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    0.9048,
+    0.9048,
+    0.8095,
+    1.0,
+    0.9524
+   ]
+  },
+  {
+   "id": "7.D",
+   "week": 7,
+   "title": "",
+   "n_items": 8,
+   "stems": [
+    "CoQ toy: (C_P=800), (C_A=1200), (C_IF=3500), (C_EF=12000). Total CoQ is",
+    "FTR finds (E=12) defects; later tests find (D=3) more. DRE is",
+    "Review effort: 4 reviewers × (0.5 h prep + 1.0 h meeting) = 6 person-h on an 8-page SRS. Review **rate** (pages/person-h) is closest to",
+    "FTR ROI toy: (E=12), (C_escape=800), (C_review=360). ROI (=(Ecdot C_escape-C_review)C_review) is closest to",
+    "If exam-week needs (R(40)ge 0.90) under constant hazard, the largest allowed lambda) is closest to",
+    "Unthrottled API at 100 guesses/s against a 4-digit PIN ((10^4) space): expected brute time scale is on the order of",
+    "Defect leakage with 80 bugs found before release and 40 after i",
+    "If login+borrow+fines are ~80% of LMS post-release bugs, the first improvement should focus on"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.8187,
+    "median": 0.875,
+    "sd": 0.0949,
+    "min": 0.5,
+    "max": 0.875
+   },
+   "item_correct_rate": [
+    0.05,
+    0.9,
+    0.95,
+    0.95,
+    1.0,
+    0.7,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "8.A",
+   "week": 8,
+   "title": "Graph-based testing and coverage",
+   "n_items": 8,
+   "stems": [
+    "In a control-flow graph (CFG) as used this week, edges primarily represent",
+    "Node (statement) coverage’s main weakness is that it",
+    "Edge (branch) coverage requires that you",
+    "Full path coverage is usually impossible in practice because",
+    "McCabe’s basis-path idea uses cyclomatic complexity mainly to",
+    "For a simple if without else, one test that takes the true branch can give",
+    "For a connected CFG, V(G) = E - N + 2. With E=12, N=8 (as in the lecture’s borrowBook CFG), V(G) equals",
+    "As a practical baseline this week recommends aiming first for"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.9688,
+    "median": 1.0,
+    "sd": 0.0555,
+    "min": 0.875,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.75,
+    1.0
+   ]
+  },
+  {
+   "id": "8.B",
+   "week": 8,
+   "title": "Mutation testing and theoretical limits",
+   "n_items": 8,
+   "stems": [
+    "Mutation testing is primarily used to",
+    "A mutant is *killed* when",
+    "A *surviving* mutant means",
+    "Mutation score is defined as",
+    "An *equivalent* mutant is problematic because",
+    "The Halting Problem implies that, in general, you cannot build a tool that",
+    "Dijkstra’s classic testing lesson stressed in lecture is that testing",
+    "Combining techniques as taught means roughly"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.975,
+    "median": 1.0,
+    "sd": 0.0513,
+    "min": 0.875,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    0.95,
+    1.0,
+    1.0,
+    0.85,
+    1.0
+   ]
+  },
+  {
+   "id": "8.C",
+   "week": 8,
+   "title": "LMS testing application",
+   "n_items": 6,
+   "stems": [
+    "The “happy path” trap for borrowBook is that testing only a successful borrow",
+    "For the lecture’s borrowBook CFG with V(G)=6, basis-path coverage needs",
+    "Original: return user.borrowedBooks.size() < 3;. Changing < to <= is a typical",
+    "If a due-date null-check mutant survives, the usual fix is to",
+    "Asking for a general willBookBeReturned(user, book) that *guarantees* correctness for arbitrary behaviour is used to illustrate",
+    "Practical workarounds taught when absolute proof is impossible include"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 1.0,
+    "median": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "9.A",
+   "week": 9,
+   "title": "SPM and COCOMO",
+   "n_items": 8,
+   "stems": [
+    "Software Project Management (SPM), as defined this week, is mainly about",
+    "Software Configuration Management (SCM) is the process of",
+    "Release management’s goal includes",
+    "The Constructive Cost Model (COCOMO) was proposed by Barry Boehm (1981) primarily to",
+    "In Basic COCOMO, the three project modes are",
+    "Flight-control software with strict constraints is the lecture’s classic example of",
+    "Intermediate COCOMO improves on Basic mainly by",
+    "A *High* Required Software Reliability rating typically"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.9812,
+    "median": 1.0,
+    "sd": 0.0612,
+    "min": 0.75,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.95,
+    0.9,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "9.B",
+   "week": 9,
+   "title": "Earned Value Management",
+   "n_items": 8,
+   "stems": [
+    "A core flaw of traditional “we’ve spent 80% of budget” reporting is that it",
+    "Planned Value (PV), also called BCWS, is",
+    "Earned Value (EV), also called BCWP, is",
+    "Actual Cost (AC / ACWP) is",
+    "Schedule Performance Index is",
+    "Cost Performance Index is",
+    "The common Estimate at Completion when current cost efficiency continues is",
+    "To-Complete Performance Index TCPI = (BAC - EV) / (BAC - AC) tells you"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.975,
+    "median": 1.0,
+    "sd": 0.0513,
+    "min": 0.875,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.8,
+    1.0
+   ]
+  },
+  {
+   "id": "9.C",
+   "week": 9,
+   "title": "LMS COCOMO and EVM application",
+   "n_items": 6,
+   "stems": [
+    "For the lecture’s LMS Intermediate COCOMO case (semi-detached, ~24 KSLOC, EAF ≈ 0.92), adjusted effort was about",
+    "Choosing *semi-detached* for that LMS was justified mainly by",
+    "At Month 3 in the LMS EVM example, totals were roughly",
+    "Those Month-3 figures imply",
+    "With BAC=$100{,}000 and CPI\\approx0.913, EAC = BAC/CPI forecasts roughly",
+    "The EVM mindset shift for the LMS is best summarised as asking"
+   ],
+   "attempts": 20,
+   "percent": {
+    "mean": 0.9,
+    "median": 0.8333,
+    "sd": 0.0997,
+    "min": 0.6667,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    0.45,
+    0.95,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "id": "10.A",
+   "week": 10,
+   "title": "Software quality and quality models",
+   "n_items": 8,
+   "stems": [
+    "The Ariane 5 failure (1996), as used this week, mainly illustrates that",
+    "The Knight Capital incident (2012) is a warning about",
+    "The lecture’s LMS cost-of-quality contrast shows that investing in prevention/appraisal can",
+    "“Quality costs till the development phase but later it becomes cheaper” means roughly that",
+    "McCall’s model organises top-level factors around",
+    "FURPS (as presented) stands for Functionality, Usability, Reliability, Performance, and",
+    "ISO/IEC 25010 relative to ISO 9126 is best described as",
+    "For a small public library LMS, the lecture’s selection matrix favours"
+   ],
+   "attempts": 15,
+   "percent": {
+    "mean": 0.975,
+    "median": 1.0,
+    "sd": 0.0701,
+    "min": 0.75,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9333,
+    1.0,
+    0.8667
+   ]
+  },
+  {
+   "id": "10.B",
+   "week": 10,
+   "title": "Complexity metrics",
+   "n_items": 8,
+   "stems": [
+    "Control-flow (“spaghetti”) complexity is mainly about",
+    "McCabe cyclomatic complexity measures",
+    "For a single connected CFG, V(G) = E - N + 2. With E=5, N=4, V(G) equals",
+    "On the lecture’s grade band, complexity in the range 1–5 is",
+    "A function graded about 11–20 (“Needs Attention”) should usually",
+    "Cognitive complexity (as contrasted with McCabe) emphasises",
+    "Halstead metrics are based on",
+    "Fan-in of a function means"
+   ],
+   "attempts": 15,
+   "percent": {
+    "mean": 0.8167,
+    "median": 0.875,
+    "sd": 0.0929,
+    "min": 0.625,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    0.0667,
+    1.0,
+    1.0,
+    0.9333,
+    1.0,
+    0.5333
+   ]
+  },
+  {
+   "id": "10.C",
+   "week": 10,
+   "title": "Practice, tools, and metric use",
+   "n_items": 6,
+   "stems": [
+    "Maintainability Index in the lecture is described as a composite that combines",
+    "A practical starter toolchain for a student LMS / small project is",
+    "Assessing a project “using ISO/IEC 25010” in the Week 10 exercise means you should",
+    "Sommerville-style DevOps / Accelerate metrics (deploy frequency, lead time, MTTR, change-fail rate) differ from McCabe mainly because they",
+    "“Don’t weaponise metrics” means",
+    "Takeaway “estimates not equal proofs” reminds you that COCOMO-class / parametric estimates"
+   ],
+   "attempts": 15,
+   "percent": {
+    "mean": 1.0,
+    "median": 1.0,
+    "sd": 0.0,
+    "min": 1.0,
+    "max": 1.0
+   },
+   "item_correct_rate": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "students": {
+  "156695fdddfac1a54c33d212e5c1f8f027b339a8667acd3028ee63bfbf7b115a": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "16285c39df28e673c938f9cf98b133341ebb7096fb1df93e5ea05709f66632c9": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "1ca41491bb8b74dbef90458f80da25a9d857aca0d2b5ed343b774d72735cada9": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "10.B": {
+    "score": 5.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "322213ca8cb0c6168c1f7448dcbf00f3899d3e276e25e707c8f50759cfb83f4c": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 3.0,
+    "max": 10.0,
+    "items": [
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "37d566face67944d30864a3a2cd72de4c20ce6514ce6d89426aa8c6e42dc0662": {
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "4d5ae9a668c8c87cf9ff9c57d9b3da8ea418b5aedad5ff96c0baba2d10f41cd4": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 3.0,
+    "max": 10.0,
+    "items": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "4ffd47930f984b416c5b8b5b1952910a0e0f6fd74fd8bbe9a6b35877184c4dad": {
+   "2.A": {
+    "score": 4.0,
+    "max": 7.0,
+    "items": [
+     0,
+     1,
+     0,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "524de7daefc13ec5225ab960c0c3bb797abc35d2210c583d3ca27610bcc73b44": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "714b7b7288d49328b7a3f5b2e56b3c09bb21ff43f47c6b25a040445962d74dc2": {
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "7649364cfbbe1be573cd5dc24a53d32dce32ccd3052010384d09ebc1296b414b": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "81b0a01691e2e20f19dab4967b72d9b0cad135f8b447e9816520dc843124195c": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 4.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 5.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 4.0,
+    "max": 8.0,
+    "items": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "10.B": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "a39a5a4ec7e6ffdf2d297a99e3d556d8bfa1284a4bff77a404e19e7a1fed7129": {
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 4.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 8.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "a8062f991831194b93658bb9083aa036f5f24d9f3a975458963ef32279d10ad6": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 4.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 8.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "adc279612537278b421295fed277fc06936908b9397d10b0e75121a52f95ff4a": {
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "b8cd75a61c6b3e23892924ae2fba4ff6b117f93cec175ba1d6621b3f80bbded5": {
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 4.0,
+    "max": 6.0,
+    "items": [
+     0,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 4.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 8.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 8.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "cb1c0fbfe8778e5c01635a3a7a1d6d58b1636f5e85d01f4c292ca553a2a029e0": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "7.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "cdf39cb396085391dd69c9f951e8715c6eb48cb77cecf3374c22e9876a5195bd": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 4.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "d5049b4656c3431bd4bc7b0d8f74a42fd5396800644b31b5faed39c5213344d6": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 5.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "e04b25634e77f9839f63ec4d2f3672c3cd95cfdf14579ff57e4ec9de57c6a459": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 8.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "fbb053fdb81879e24b1713c51adedd46b75bc716255a7f0b811ea88a71926e02": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 3.0,
+    "max": 6.0,
+    "items": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 4.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 6.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "fc4a01961ed049f794ab1d3393eb4985becf2f691c504a89caacad89eabacdb5": {
+   "2.A": {
+    "score": 7.0,
+    "max": 7.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "2.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "3.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "4.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "5.C": {
+    "score": 5.0,
+    "max": 5.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.A": {
+    "score": 9.0,
+    "max": 10.0,
+    "items": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.B": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "6.C": {
+    "score": 10.0,
+    "max": 10.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.C": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "7.D": {
+    "score": 7.0,
+    "max": 8.0,
+    "items": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "8.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "9.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.A": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.B": {
+    "score": 8.0,
+    "max": 8.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "10.C": {
+    "score": 6.0,
+    "max": 6.0,
+    "items": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ }
+}
