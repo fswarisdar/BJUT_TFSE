@@ -1,0 +1,8 @@
+# Student data, code lists and answer keys must never be published from this public repository.
+results/
+keys/
+**/codes.csv
+**/grading_overrides.json
+docs/**/*.csv
+docs/**/*.xlsx
+docs/**/*.xls
