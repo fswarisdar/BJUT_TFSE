@@ -1,0 +1,17 @@
+{
+  "measured_at": "2026-12-13T19:03:22+08:00",
+  "platform": "Windows AMD64",
+  "python": "3.12.10",
+  "titles": 1000,
+  "copies": 1000,
+  "samples": 40,
+  "warmup": 5,
+  "endpoint": "GET /api/catalog?q=Benchmark",
+  "result_count_per_request": 1000,
+  "scope": "local HTTP request, database search, JSON response and client JSON decoding",
+  "median_ms": 44.088,
+  "p95_ms": 50.747,
+  "max_ms": 74.272,
+  "target_p95_ms": 2000,
+  "target_met": true
+}

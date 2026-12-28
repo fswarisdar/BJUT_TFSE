@@ -1,0 +1,11 @@
+{
+  "python_source_files": 16,
+  "physical_source_lines": 2685,
+  "nonblank_noncomment_lines": 2385,
+  "scope": "ill_hub/*.py; includes blanks/comments; excludes tests and scripts",
+  "complexity_convention": "1 + branches + except handlers + short-circuit boolean decisions",
+  "complexity": [
+    {"file": "ill_hub/circulation.py", "function": "_date_taken", "v_g": 6},
+    {"file": "ill_hub/loan_policy.py", "function": "late_fee_cents", "v_g": 1}
+  ]
+}
