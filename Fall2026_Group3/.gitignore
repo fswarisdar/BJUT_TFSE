@@ -1,0 +1,20 @@
+/.venv/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+/.env
+/.env.*
+!/.env.example
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+/test-results/
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+# Keep actual course evidence under docs/evidence tracked.

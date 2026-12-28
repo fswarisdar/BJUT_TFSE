@@ -1,0 +1,77 @@
+G3 馆际互借小枢纽
+B 组员交接清单
+
+一、从哪里开始
+
+压缩包内是已联调的完整项目，包含 A 的申请、B 的运输与站内通知，以及 C 的借还和返馆。先用包内演示库走一遍，再修改你负责的环节。用 VS Code 打开包含 README.md、ill_hub 和 demo.sqlite3 的目录，在该目录的终端运行。
+
+macOS 或 Linux（示例使用 Python 3.11，也可以用本机更高版本）
+  python3.11 -m venv .venv
+  source .venv/bin/activate
+  python -m ill_hub.web --db demo.sqlite3 --port 8000
+
+Windows PowerShell（将 -3.11 换为本机已安装的 3.11 或更高版本）
+  py -3.11 -m venv .venv
+  .\.venv\Scripts\python.exe -m ill_hub.web --db demo.sqlite3 --port 8000
+
+浏览器打开 http://127.0.0.1:8000。保持终端开启，结束后按 Ctrl+C。端口已占用时，可把命令和浏览器地址里的 8000 一起改成 8001。演示库已初始化，可直接登录。需要复测原始申请时，另解压一份作为测试副本。
+
+二、演示账号与起始记录
+
+角色                     账号              密码
+系统管理员               librarian         StaffDemo2026
+合作馆（出借馆）馆员     lender_demo       LenderDemo2026
+取书馆馆员               pickup_demo       PickupDemo2026
+申请读者                 reader            ReaderDemo2026
+候补读者                 waitlist_demo     WaitlistDemo2026
+
+以上账号与数据都是演示用。验收分馆权限时，请使用两家馆员账号。切换角色前退出当前账号。
+
+演示申请 #1 已批准。《软件工程（演示）》从合作馆发往取书馆，合作馆复本条码为 ILL-B-001。
+
+三、B 的范围及对接点
+
+• A 负责读者申请、出借馆审批和候补排队。审批后的状态为 approved，B 在「流转工作台 → 待发运」接手。
+• B 负责登记发运、确认到馆和关联站内通知。合作馆发运后变为 in_transit，指定取书馆签收后变为 available_here，读者在「站内通知」收到「图书已到馆」。
+• C 从 available_here 开始办理借出、本地还书和返馆。借出后为 on_loan，本地还书后为 return_pending，合作馆确认实物返还后为 returned_to_partner。返馆事务释放复本，按「书目 + 出借馆」从 A 的候补队列取队首，并写入「候补复本可借」通知。
+
+代码入口
+  ill_hub/circulation.py           CirculationService 的发运、签收和通知
+  ill_hub/circulation_schema.py    发运、审计和通知表
+  ill_hub/integration.py           A、B、C 共用的状态、复本位置与候补操作
+  ill_hub/web.py                    网页接口
+  ill_hub/web_assets/app.js         流转工作台、申请进度、办理按钮和读者通知
+  tests/test_circulation.py        流转和并发回归测试
+  tests/test_web.py                 网页接口、分馆权限和通知隐私测试
+
+接口与数据约定
+
+• GET /api/requests/{id}/circulation 返回当前实物、借阅状态及该账号可执行的 actions。POST /api/requests/{id}/operations 使用现有登录会话，发送 JSON 并带 X-ILL-Request 请求头，值为 1。
+• 发运示例 {"action":"ship","barcode":"ILL-B-001","tracking":"TEST-001"}。也可传 copy_id。条码按出借馆查找。签收动作是 receive，若传 library_id，必须等于该申请的指定取书馆。
+• 发运需要已批准申请、出借馆权限和匹配的可借复本。ill_shipments.request_id 是主键，保证同一申请最多有一条发运记录。ill_active_shipment_copy 唯一索引保证同一册复本同时只参与一笔未返馆的发运。
+• 申请状态、实物位置、操作记录和触发的通知在同一事务内提交。保留现有状态校验、分馆授权和通知去重逻辑，对接时走正常服务入口。
+• GET /api/notifications 只返回当前读者的通知。POST /api/notifications/{id}/read 标记已读。到馆通知与申请编号关联，候补通知与候补记录去重。
+
+四、和 A、C 一起验收
+
+[ ] 正常发运。用 lender_demo 打开「流转工作台 → 待发运」，在申请 #1 点「查看进度 → 登记发运」，输入 ILL-B-001。检查状态为「运输中」，只绑定一册复本并记录一次发运事件。
+
+[ ] 拦截重复发运、错馆签收和在途借出。成功发运后「登记发运」不再可用。签收前「办理借出」不可用，合作馆账号也不能代取书馆签收。用下面的 pytest 复测后端仍会拒绝相应请求，并保持发运记录数和申请状态。
+
+[ ] 到馆通知。用 pickup_demo 打开「待签收 → 查看进度 → 确认到馆」。进度应显示「已到馆」和取书截止日期。再用 reader 打开「站内通知」，确认有对应申请 #1 的「图书已到馆」，并验证已读操作。
+
+[ ] 候补联调。在发运后、返馆前，用 waitlist_demo 进入「馆藏检索」，展开《软件工程（演示）》，在合作馆复本处「加入候补」。取书馆馆员完成「办理借出」和「办理归还」后，由合作馆馆员在「待返还」点「确认返还合作馆」。验证复本恢复可借，候补队首收到且只收到一次「候补复本可借」。
+
+[ ] 操作记录。馆员打开「操作记录」，核对发运、到馆和返馆确认各有记录，并显示对应办理人、馆别和时间。
+
+测试（先激活前面创建的环境，或将 python 替换为该环境的解释器）
+  python -m pip install -r requirements-dev.txt
+  python -m pytest -q tests/test_circulation.py tests/test_web.py
+  python -m pytest -q
+  python -m ruff check .
+
+五、请带回给小组的内容
+
+• 你修改的文件或提交链接，以及每项改动的说明。涉及 A 或 C 接口的变更，请同步相应入口和测试。
+• 本机运行命令和实际测试结果。附少量截图或简短录屏，能看出发运成功、错馆或在途操作被拦截、到馆通知和候补通知即可。
+• 如果小组选用课程建议的「禁止重复发运」作为创意项，请提供安全性质、一次成功发运轨迹和一次重复发运被拒绝的轨迹，注明对应测试，供小组整理到 docs/formal.md。
